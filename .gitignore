@@ -1,0 +1,28 @@
+# Raw and cleaned datasets
+data/raw/*
+data/cleaned/*
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Keep empty data folders
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
